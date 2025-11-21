@@ -1,7 +1,7 @@
-#E-COMMERCE: PAINEL DE PERFORMANCE E ESTRATÉGIA DE VENDAS (PYTHON/SQL & POWER BI)
-#Este projeto demonstra um fluxo de trabalho completo em Ciência de Dados e Business Intelligence (BI), começando com a engenharia e unificação de dados em Python/SQLite e culminando na criação de um Dashboard Estratégico interativo no Power BI.
+# <h1>E-COMMERCE: PAINEL DE PERFORMANCE E ESTRATÉGIA DE VENDAS (PYTHON/SQL & POWER BI)
+## <h2>Este projeto demonstra um fluxo de trabalho completo em Ciência de Dados e Business Intelligence (BI), começando com a engenharia e unificação de dados em Python/SQLite e culminando na criação de um Dashboard Estratégico interativo no Power BI.
 
-#1. Stack Tecnológico
+*1. Stack Tecnológico*
 #Engenharia de Dados (ETL): Python (Pandas) e SQLite
 
 #Modelagem de Dados: DAX
